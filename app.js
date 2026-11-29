@@ -12,7 +12,17 @@
     'hero.cta': 'Plan my shipment', 'hero.discover': 'The LW experience', 'hero.fact1.label': 'EQUIPMENT', 'hero.fact2.label': 'AVAILABILITY', 'hero.fact2.value': '24 hours · 7 days a week',
     'video.play': 'Bring it to life', 'ticker.us': 'UNITED STATES',
     'equipment.kicker': '01 / THE RIGHT EQUIPMENT',
-    'equipment.title': 'Two solutions.<br>One direction.',
+    'equipment.title': 'Four solutions.<br>One direction.', 'hero.fact1.value': 'Flatbed · Dry van · Lowboy · Step deck',
+    'equipment.flat.more': 'More about flatbed freight', 'equipment.dry.more': 'More about dry van freight',
+    'equipment.low.tab': 'Lowboy', 'equipment.low.alt': 'Line drawing of a lowboy trailer carrying an excavator',
+    'equipment.low.type': 'LOWBOY TRAILER', 'equipment.low.title': 'Heavy, wide, tall.<br>Well planned.',
+    'equipment.low.body': 'For heavy machinery and oversize loads. We find the right lowboy and coordinate permits and escorts with the carrier.',
+    'equipment.low.item1': 'Excavators, loaders and dozers', 'equipment.low.item2': 'Wide, tall or heavy loads', 'equipment.low.item3': 'Permits and escorts coordinated', 'equipment.low.choose': 'Choose lowboy', 'equipment.low.more': 'More about lowboy and oversize transport',
+    'equipment.step.alt': 'Line drawing of a step deck trailer with a Rolltite sliding tarp system',
+    'equipment.step.type': 'STEP DECK · ROLLTITE SLIDING TARP', 'equipment.step.title': 'More height.<br>Covered when needed.',
+    'equipment.step.body': 'A step deck gives extra clearance for tall freight. A Rolltite adds a sliding tarp system: side or overhead loading, with cargo protected from the weather.',
+    'equipment.step.item1': 'Machinery and tall loads', 'equipment.step.item2': 'Side or overhead crane loading', 'equipment.step.item3': 'Freight protected from rain and road salt', 'equipment.step.choose': 'Choose step deck / Rolltite', 'equipment.step.more': 'More about machinery transport',
+    'form.mode.low': 'Lowboy',
     'equipment.intro': 'The right solution starts with your cargo. We coordinate transport with equipment suited to its dimensions, weight and destination.',
     'equipment.flat.alt': 'Open flatbed trailer with securely strapped steel beams',
     'equipment.flat.type': 'OPEN PLATFORM TRAILER', 'equipment.flat.title': 'More space.<br>More possibilities.',
@@ -93,7 +103,7 @@
   const form = $('#quote-form'), steps = $$('[data-form-step]'), tabs = $$('[data-equipment]');
   const error = $('#form-error'), status = $('#form-status');
   const pick = (fr, en) => lang === 'fr' ? fr : en;
-  const modeName = () => $('#f-mode').value === 'flatbed' ? 'Flatbed' : $('#f-mode').value === 'drybox' ? 'Drybox' : pick('Équipement à préciser', 'Equipment to be confirmed');
+  const modeName = () => $('#f-mode').value ? $('#f-mode').selectedOptions[0].textContent : pick('Équipement à préciser', 'Equipment to be confirmed');
   function summary() {
     $('[data-summary-route]').textContent = `${$('#f-origin').value || '…'} → ${$('#f-destination').value || '…'}`;
     $('[data-summary-mode]').textContent = modeName();
@@ -114,7 +124,7 @@
     $('.video-symbol').textContent = playing ? 'Ⅱ' : '▷';
   }
   function chooseEquipment(mode, focus = false) {
-    $('.equipment-tabs').style.setProperty('--tab-index', mode === 'drybox' ? '1' : '0');
+    $('.equipment-tabs').style.setProperty('--tab-index', String(Math.max(0, tabs.findIndex(t => t.dataset.equipment === mode))));
     tabs.forEach(t => {
       const active = t.dataset.equipment === mode;
       t.setAttribute('aria-selected', String(active));

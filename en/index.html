@@ -70,7 +70,7 @@
         </div>
         <div class="hero-bottom">
           <div class="hero-facts">
-            <div><span class="micro" data-i18n="hero.fact1.label">EQUIPMENT</span><span>Flatbed + Drybox</span></div>
+            <div><span class="micro" data-i18n="hero.fact1.label">EQUIPMENT</span><span data-i18n="hero.fact1.value">Flatbed · Dry van · Lowboy · Step deck</span></div>
             <div><span class="micro" data-i18n="hero.fact2.label">AVAILABILITY</span><span data-i18n="hero.fact2.value">24 hours · 7 days a week</span></div>
           </div>
           <button id="video-toggle" class="video-toggle" type="button" aria-pressed="false"><span class="video-symbol" aria-hidden="true">▷</span><span data-video-label="" data-i18n="video.play">Bring it to life</span></button>
@@ -87,12 +87,14 @@
 
     <section class="equipment section shell" id="equipements" aria-labelledby="equipment-title">
       <div class="section-heading reveal">
-        <div><p class="eyebrow" data-i18n="equipment.kicker">01 / THE RIGHT EQUIPMENT</p><h2 id="equipment-title" data-i18n="equipment.title">Two solutions.<br>One direction.</h2></div>
+        <div><p class="eyebrow" data-i18n="equipment.kicker">01 / THE RIGHT EQUIPMENT</p><h2 id="equipment-title" data-i18n="equipment.title">Four solutions.<br>One direction.</h2></div>
         <p class="section-intro" data-i18n="equipment.intro">The right solution starts with your cargo. We coordinate transport with equipment suited to its dimensions, weight and destination.</p>
       </div>
       <div class="equipment-tabs" role="tablist" aria-label="Choose equipment">
         <button id="tab-flatbed" type="button" role="tab" aria-selected="true" aria-controls="panel-flatbed" tabindex="0" data-equipment="flatbed"><span>01</span>Flatbed<span class="tab-arrow" aria-hidden="true">↗</span></button>
         <button id="tab-drybox" type="button" role="tab" aria-selected="false" aria-controls="panel-drybox" tabindex="-1" data-equipment="drybox"><span>02</span>Drybox<span class="tab-arrow" aria-hidden="true">↗</span></button>
+        <button id="tab-fardier" type="button" role="tab" aria-selected="false" aria-controls="panel-fardier" tabindex="-1" data-equipment="fardier"><span>03</span><span data-i18n="equipment.low.tab">Lowboy</span><span class="tab-arrow" aria-hidden="true">↗</span></button>
+        <button id="tab-stepdeck" type="button" role="tab" aria-selected="false" aria-controls="panel-stepdeck" tabindex="-1" data-equipment="stepdeck"><span>04</span>Step deck · Rolltite<span class="tab-arrow" aria-hidden="true">↗</span></button>
       </div>
       <div class="equipment-stage reveal">
         <article class="equipment-panel" id="panel-flatbed" role="tabpanel" aria-labelledby="tab-flatbed">
@@ -106,7 +108,7 @@
             <p data-i18n="equipment.flat.body">For materials, equipment and cargo suited to an open platform. We plan your shipment around the actual characteristics of your freight.</p>
             <ul class="equipment-list"><li data-i18n="equipment.flat.item1">Construction materials</li><li data-i18n="equipment.flat.item2">Equipment and machinery</li><li data-i18n="equipment.flat.item3">Flatbed-compatible loads</li></ul>
             <button class="text-link equipment-choose" type="button" data-choose-mode="flatbed"><span data-i18n="equipment.flat.choose">Choose Flatbed</span><span aria-hidden="true">↗</span></button>
-            <a class="text-link" href="/en/flatbed-freight/"><span>En savoir plus sur le flatbed</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="/en/flatbed-freight/"><span data-i18n="equipment.flat.more">More about flatbed freight</span><span aria-hidden="true">↗</span></a>
           </div>
         </article>
         <article class="equipment-panel" id="panel-drybox" role="tabpanel" aria-labelledby="tab-drybox" hidden="">
@@ -120,7 +122,35 @@
             <p data-i18n="equipment.dry.body">For freight that needs an enclosed trailer. We arrange transport for your pallets and Drybox-compatible cargo.</p>
             <ul class="equipment-list"><li data-i18n="equipment.dry.item1">Palletized freight</li><li data-i18n="equipment.dry.item2">Enclosed trailer loading</li><li data-i18n="equipment.dry.item3">Non-refrigerated road transport</li></ul>
             <button class="text-link equipment-choose" type="button" data-choose-mode="drybox"><span data-i18n="equipment.dry.choose">Choose Drybox</span><span aria-hidden="true">↗</span></button>
-            <a class="text-link" href="/en/dry-van-freight/"><span>En savoir plus sur le drybox</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="/en/dry-van-freight/"><span data-i18n="equipment.dry.more">More about dry van freight</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="equipment-panel" id="panel-fardier" role="tabpanel" aria-labelledby="tab-fardier" hidden="">
+          <div class="equipment-image equipment-drawing">
+            <svg viewBox="0 0 520 200" role="img" aria-label="Line drawing of a lowboy trailer carrying an excavator" data-i18n-aria="equipment.low.alt" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M40 96h70l22 40h200l22-28h126"></path><path d="M132 136v8h200v-8"></path><path d="M354 108v12h126v-12"></path><path d="M40 96v-14h44v14"></path><path d="M62 96v40"></path><path d="M50 136h24"></path><circle cx="392" cy="150" r="13"></circle><circle cx="392" cy="150" r="3"></circle><circle cx="424" cy="150" r="13"></circle><circle cx="424" cy="150" r="3"></circle><circle cx="456" cy="150" r="13"></circle><circle cx="456" cy="150" r="3"></circle><path d="M170 136v-34h70v34"></path><path d="M186 102V80h38v22"></path><path d="M224 86l52-30 34 46"></path><path d="M310 102l-8 22h-18z"></path><path d="M20 164h480" stroke-width="1.5" opacity=".5"></path></svg>
+            <span class="image-index">LW / 03</span>
+          </div>
+          <div class="equipment-copy">
+            <p class="micro" data-i18n="equipment.low.type">LOWBOY TRAILER</p>
+            <h3 data-i18n="equipment.low.title">Heavy, wide, tall.<br>Well planned.</h3>
+            <p data-i18n="equipment.low.body">For heavy machinery and oversize loads. We find the right lowboy and coordinate permits and escorts with the carrier.</p>
+            <ul class="equipment-list"><li data-i18n="equipment.low.item1">Excavators, loaders and dozers</li><li data-i18n="equipment.low.item2">Wide, tall or heavy loads</li><li data-i18n="equipment.low.item3">Permits and escorts coordinated</li></ul>
+            <button class="text-link equipment-choose" type="button" data-choose-mode="lowboy"><span data-i18n="equipment.low.choose">Choose lowboy</span><span aria-hidden="true">↗</span></button>
+            <a class="text-link" href="/en/lowboy-oversize-transport/"><span data-i18n="equipment.low.more">More about lowboy and oversize transport</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="equipment-panel" id="panel-stepdeck" role="tabpanel" aria-labelledby="tab-stepdeck" hidden="">
+          <div class="equipment-image equipment-drawing">
+            <svg viewBox="0 0 520 200" role="img" aria-label="Line drawing of a step deck trailer with a Rolltite sliding tarp system" data-i18n-aria="equipment.step.alt" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M40 100h96v22h344v10H126v-22H40z"></path><path d="M62 110v26"></path><path d="M50 136h24"></path><circle cx="410" cy="150" r="13"></circle><circle cx="410" cy="150" r="3"></circle><circle cx="444" cy="150" r="13"></circle><circle cx="444" cy="150" r="3"></circle><path d="M150 122V58q0-10 10-10h300q10 0 10 10v64"></path><path d="M190 48v74" stroke-width="1.5" opacity=".7"></path><path d="M230 48v74" stroke-width="1.5" opacity=".7"></path><path d="M270 48v74" stroke-width="1.5" opacity=".7"></path><path d="M310 48v74" stroke-width="1.5" opacity=".7"></path><path d="M350 48v74" stroke-width="1.5" opacity=".7"></path><path d="M390 48v74" stroke-width="1.5" opacity=".7"></path><path d="M430 48v74" stroke-width="1.5" opacity=".7"></path><path d="M52 100V70q0-8 8-8h60q8 0 8 8v30" stroke-dasharray="5 6" stroke-width="1.5" opacity=".7"></path><path d="M20 164h480" stroke-width="1.5" opacity=".5"></path></svg>
+            <span class="image-index">LW / 04</span>
+          </div>
+          <div class="equipment-copy">
+            <p class="micro" data-i18n="equipment.step.type">STEP DECK · ROLLTITE SLIDING TARP</p>
+            <h3 data-i18n="equipment.step.title">More height.<br>Covered when needed.</h3>
+            <p data-i18n="equipment.step.body">A step deck gives extra clearance for tall freight. A Rolltite adds a sliding tarp system: side or overhead loading, with cargo protected from the weather.</p>
+            <ul class="equipment-list"><li data-i18n="equipment.step.item1">Machinery and tall loads</li><li data-i18n="equipment.step.item2">Side or overhead crane loading</li><li data-i18n="equipment.step.item3">Freight protected from rain and road salt</li></ul>
+            <button class="text-link equipment-choose" type="button" data-choose-mode="step deck"><span data-i18n="equipment.step.choose">Choose step deck / Rolltite</span><span aria-hidden="true">↗</span></button>
+            <a class="text-link" href="/en/machinery-transport/"><span data-i18n="equipment.step.more">More about machinery transport</span><span aria-hidden="true">↗</span></a>
           </div>
         </article>
       </div>
@@ -265,7 +295,7 @@
             <fieldset class="form-step" data-form-step="1">
               <legend data-i18n="form.cargo.title">What are we moving?</legend>
               <p class="step-description" data-i18n="form.cargo.description">A few details make all the difference when planning your transport.</p>
-              <div class="field"><label for="f-mode" data-i18n="form.mode">Preferred equipment</label><select id="f-mode" name="mode"><option value="" data-i18n="form.mode.unsure">Let’s determine it together</option><option value="flatbed">Flatbed</option><option value="drybox">Drybox</option></select></div>
+              <div class="field"><label for="f-mode" data-i18n="form.mode">Preferred equipment</label><select id="f-mode" name="mode"><option value="" data-i18n="form.mode.unsure">Let’s determine it together</option><option value="flatbed">Flatbed</option><option value="drybox">Drybox</option><option value="lowboy" data-i18n="form.mode.low">Lowboy</option><option value="step deck">Step deck</option><option value="rolltite">Rolltite</option><option value="hotshot">Hotshot</option></select></div>
               <div class="field"><label for="f-details" data-i18n="form.details">Your cargo and schedule</label><textarea id="f-details" name="details" required="" maxlength="5000" rows="5" placeholder="Type of freight, dimensions, weight, dates and loading requirements…" data-i18n-ph="form.details.ph"></textarea></div>
             </fieldset>
             <fieldset class="form-step" data-form-step="2">

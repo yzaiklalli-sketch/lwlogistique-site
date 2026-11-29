@@ -535,3 +535,19 @@ h1>span { color:var(--color-primary); }
   .hero-media { transform:none!important; }
   .button>span:last-child[aria-hidden] { transform:none!important; }
 }
+
+/* 4 équipements */
+.equipment-tabs::after { width:25%; }
+.equipment-tabs>button { width:25%; padding-inline:var(--space-4); font-size:var(--text-lg); white-space:nowrap; }
+.equipment-drawing { display:grid; place-items:center; padding:var(--space-8); background:var(--color-bg); color:var(--color-text); }
+.equipment-drawing svg { width:min(100%,560px); height:auto; }
+@media (max-width:1150px) {
+  .equipment-tabs { flex-wrap:wrap; gap:0; }
+  .equipment-tabs::after { display:none; }
+  .equipment-tabs>button { width:50%; border-bottom:2px solid transparent; }
+  .equipment-tabs>button[aria-selected=true] { border-bottom-color:var(--color-primary); }
+}
+@media (max-width:700px) {
+  .equipment-tabs>button { font-size:var(--text-base); padding:var(--space-4) var(--space-3); }
+  .equipment-drawing { padding:var(--space-5); }
+}
