@@ -552,3 +552,4 @@ h1>span { color:var(--color-primary); }
   .equipment-drawing { padding:var(--space-5); }
 }
 #panel-fardier .equipment-image img { object-position:62% center; }
+#panel-stepdeck .equipment-image img { object-position:55% center; }

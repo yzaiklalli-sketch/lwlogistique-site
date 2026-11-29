@@ -18,7 +18,7 @@
     'equipment.low.type': 'LOWBOY TRAILER', 'equipment.low.title': 'Heavy, wide, tall.<br>Well planned.',
     'equipment.low.body': 'For heavy machinery and oversize loads. We find the right lowboy and coordinate permits and escorts with the carrier.',
     'equipment.low.item1': 'Excavators, loaders and dozers', 'equipment.low.item2': 'Wide, tall or heavy loads', 'equipment.low.item3': 'Permits and escorts coordinated', 'equipment.low.choose': 'Choose lowboy', 'equipment.low.more': 'More about lowboy and oversize transport',
-    'equipment.step.alt': 'Line drawing of a step deck trailer with a Rolltite sliding tarp system',
+    'equipment.step.alt': 'Orange wheel loader chained down on a step deck trailer pulled by a green highway tractor',
     'equipment.step.type': 'STEP DECK · ROLLTITE SLIDING TARP', 'equipment.step.title': 'More height.<br>Covered when needed.',
     'equipment.step.body': 'A step deck gives extra clearance for tall freight. A Rolltite adds a sliding tarp system: side or overhead loading, with cargo protected from the weather.',
     'equipment.step.item1': 'Machinery and tall loads', 'equipment.step.item2': 'Side or overhead crane loading', 'equipment.step.item3': 'Freight protected from rain and road salt', 'equipment.step.choose': 'Choose step deck / Rolltite', 'equipment.step.more': 'More about machinery transport',
