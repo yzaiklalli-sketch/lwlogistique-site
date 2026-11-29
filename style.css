@@ -551,3 +551,4 @@ h1>span { color:var(--color-primary); }
   .equipment-tabs>button { font-size:var(--text-base); padding:var(--space-4) var(--space-3); }
   .equipment-drawing { padding:var(--space-5); }
 }
+#panel-fardier .equipment-image img { object-position:62% center; }

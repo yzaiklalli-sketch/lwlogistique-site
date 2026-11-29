@@ -14,7 +14,7 @@
     'equipment.kicker': '01 / THE RIGHT EQUIPMENT',
     'equipment.title': 'Four solutions.<br>One direction.', 'hero.fact1.value': 'Flatbed · Dry van · Lowboy · Step deck',
     'equipment.flat.more': 'More about flatbed freight', 'equipment.dry.more': 'More about dry van freight',
-    'equipment.low.tab': 'Lowboy', 'equipment.low.alt': 'Line drawing of a lowboy trailer carrying an excavator',
+    'equipment.low.tab': 'Lowboy', 'equipment.low.alt': 'Yellow hydraulic excavator chained down on a lowboy trailer pulled by a green highway tractor',
     'equipment.low.type': 'LOWBOY TRAILER', 'equipment.low.title': 'Heavy, wide, tall.<br>Well planned.',
     'equipment.low.body': 'For heavy machinery and oversize loads. We find the right lowboy and coordinate permits and escorts with the carrier.',
     'equipment.low.item1': 'Excavators, loaders and dozers', 'equipment.low.item2': 'Wide, tall or heavy loads', 'equipment.low.item3': 'Permits and escorts coordinated', 'equipment.low.choose': 'Choose lowboy', 'equipment.low.more': 'More about lowboy and oversize transport',
