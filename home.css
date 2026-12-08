@@ -335,3 +335,6 @@ p{margin:0}
 }
 .flip{gap:1px}
 .flip .ch{padding:4px 1px;min-width:.68em}
+
+.hdr-lang{display:inline-grid;place-items:center;min-width:40px;height:40px;padding:0 10px;border:1px solid var(--line);border-radius:999px;font:600 13px var(--font-body);letter-spacing:.08em;color:var(--fog);transition:color .2s,border-color .2s}
+.hdr-lang:hover{color:var(--cream);border-color:var(--cream)}

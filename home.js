@@ -1,3 +1,4 @@
+const EN = (document.documentElement.lang||'').startsWith('en');
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -102,7 +103,7 @@
       f.classList.toggle('invalid', bad && f.type !== 'checkbox');
       if (bad) ok = false;
     });
-    if (!ok) err.textContent = 'Merci de remplir les champs requis.';
+    if (!ok) err.textContent = (EN?'Please fill in the required fields.':'Merci de remplir les champs requis.');
     return ok;
   }
   next.addEventListener('click', () => { if (valid(cur)) show(cur + 1); });
@@ -110,14 +111,14 @@
   form.addEventListener('submit', async e => {
     e.preventDefault();
     if (!valid(2)) return;
-    send.disabled = true; send.textContent = 'Envoi…';
+    send.disabled = true; send.textContent = (EN?'Sending…':'Envoi…');
     try {
       const data = new URLSearchParams(new FormData(form)).toString();
       const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: data });
       if (!res.ok) throw new Error(res.status);
     } catch (_) {
-      send.disabled = false; send.textContent = 'Envoyer ma demande →';
-      err.textContent = 'L’envoi n’a pas fonctionné. Réessayez ou appelez-nous au 450-436-0852.';
+      send.disabled = false; send.textContent = (EN?'Send my request →':'Envoyer ma demande →');
+      err.textContent = (EN?'Sending failed. Please try again or call us at 450-436-0852.':'L’envoi n’a pas fonctionné. Réessayez ou appelez-nous au 450-436-0852.');
       return;
     }
     stepsEls.forEach(s => s.classList.remove('active'));
