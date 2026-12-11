@@ -121,6 +121,7 @@ const EN = (document.documentElement.lang||'').startsWith('en');
       err.textContent = (EN?'Sending failed. Please try again or call us at 450-436-0852.':'L’envoi n’a pas fonctionné. Réessayez ou appelez-nous au 450-436-0852.');
       return;
     }
+    if (window.gtag) gtag('event','conversion',{'send_to':'AW-18520093102/llKqCJmGusodEK7jiP9E','value':1.0,'currency':'CAD'});
     stepsEls.forEach(s => s.classList.remove('active'));
     $('.qf-top', form).hidden = true; $('.qf-nav', form).hidden = true;
     $('.qf-done', form).hidden = false;
