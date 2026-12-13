@@ -1,8 +1,10 @@
+/* Police de secours ajustée à la largeur de Cabinet Grotesk : évite le saut de mise en page au chargement */
+@font-face{font-family:'CG Fallback';src:local('Arial Bold'),local('Arial-BoldMT'),local('Liberation Sans Bold'),local('Arimo Bold'),local('Roboto Bold'),local('Helvetica Neue Bold'),local('Arial');size-adjust:81%}
 :root{
   --ink:#08140D; --night:#0B1A11; --forest:#12281B; --forest-2:#1A3524; --brand:#2B4A2D; --moss:#3F6B42;
   --cream:#F3EFE4; --cream-2:#E7E1D1; --fog:rgba(243,239,228,.66); --line:rgba(243,239,228,.14);
   --amber:#F2B233; --amber-2:#FFC94D;
-  --font-display:'Cabinet Grotesk','Arial Black',sans-serif;
+  --font-display:'Cabinet Grotesk','CG Fallback','Arial Black',sans-serif;
   --font-body:'General Sans','Segoe UI',sans-serif;
   --r:18px; --ease:cubic-bezier(.2,.7,.1,1);
   --wrap:min(1320px, 100% - clamp(32px,6vw,96px));
